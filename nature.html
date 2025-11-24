@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    a {
+        color: #22834c;
+        font-weight: bold;
+        line-height: 30px;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: #1a5c3e;
+        box-shadow: 10px 10px 5px rgb(154, 202, 122);
+    }
+
+    body {
+        background-color: rgb(218, 234, 213);
+        padding: 0;
+        margin: 0;
+    }
+
+    .heroo {
+        display: flex;
+        flex-direction: column;
+
+
+
+
+    }
+
+    ul {
+        position: absolute;
+        bottom: 0;
+        margin-bottom: 0;
+    }
+
+
+    .hero-section {
+        background-image: url(./assets/nature-in-lebanon-.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 100%;
+        height: 400px;
+        margin: 0;
+        position: relative;
+        margin-top: 0;
+
+    }
+
+    p {
+        text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.8), 0 0 5px rgba(0, 0, 0, 0.6);
+        color: rgb(246, 241, 241);
+        font-size: 39px;
+        background-color: rgba(62, 116, 218, 0.3);
+        display: inline-block;
+    }
+
+    .hero-content h1 {
+        color:rgb(241, 238, 238);
+        text-shadow: #050302;
+        text-shadow: 3px 3px 3px black;
+        background-color: rgba(6, 50, 130, 0.3);
+        display: inline-block;
+    }
+
+    .hero-content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .nav-bar ul li a {
+        color: rgb(10, 6, 51);
+
+    }
+
+    .nav-bar ul {
+        width: 96.4vw;
+       
+    }
+
+    img {
+
+        position: absolute;
+        width: 450px;
+        height: 250px;
+        padding-left: 200px;
+        top: 500px;
+    }
+
+    h2 {
+        position: absolute;
+        left: 199px;
+        top: 430px;
+        color: #0d291c;
+        font-family: 'Press Start 2P' cursive;
+        text-shadow: 2px 2px 8px #cdc6c6;
+    }
+
+    .image-new {
+        position: absolute;
+        width: 300px;
+        height: 250px;
+        padding-left: 270px;
+        top: 250px;
+        left: 200px;
+
+    }
+
+    .new-peak {
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        top: 550px;
+        left: 800px;
+
+    }
+
+
+    .fourth-img {
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        top: 275px;
+        left: 490px;
+
+    }
+
+    .text {
+        position: absolute;
+        top: 800px;
+        left: 200px;
+        font-size: 20px;
+        text-shadow: 0 0 8px rgb(230, 211, 211);
+        border-left: 4px solid rgb(15, 128, 122);
+        padding-left: 15px;
+        line-height: 1.7;
+        background: rgba(255, 255, 255, 0.6);
+        color: #1a3b1a;
+        backdrop-filter: blur(5px);
+    }
+
+    .baatara {
+        position: absolute;
+        padding-left: 3px;
+        top: 605px;
+        left: 98px;
+        width: 450px;
+        height: 250px;
+
+    }
+
+
+
+    .new-tiltle {
+        position: absolute;
+        left: 100px;
+        top: 540px;
+    }
+
+    .river {
+        position: absolute;
+        left: 235px;
+        top: 605px;
+        width: 300px;
+        height: 250px;
+
+    }
+
+    .forest {
+        position: absolute;
+        left: 400px;
+        top: 605px;
+        width: 300px;
+        height: 200px;
+    }
+
+    .new-river {
+        position: absolute;
+        padding-left: 3px;
+        top:999px;
+        left: 98px;
+        width:350px;
+        height:350px;
+
+    }
+    h3{ position: absolute;
+    z-index: 1;
+        left:560px;
+        top:1320px;
+        background-color: rgba(0,0,0,0.8);
+        color:#cdc6c6;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    height: 25px;
+    }
+
+    .paragraph2 p {
+        position: absolute;
+        top: 1520px;
+        left: 200px;
+        font-size: 20px;
+        text-shadow: 0 0 8px rgb(230, 211, 211);
+        border-left: 4px solid rgb(15, 128, 122);
+        padding-left: 15px;
+        line-height: 1.7;
+        background: rgba(255, 255, 255, 0.6);
+        color: #1a3b1a;
+        backdrop-filter: blur(5px);
+
+    }
+
+.nahribrahim{
+     position: absolute;
+        padding-left: 3px;
+        top:999px;
+        left:285px;
+     width:350px;
+        height:350px;
+
+}
+.jeita{
+     position: absolute;
+        padding-left: 3px;
+        top:1999px;
+        left:950px;
+     width:350px;
+        height:350px;
+
+}
+.places{
+     position: absolute;
+        left:190px;
+        top:1933px;
+
+}
+
+.cedar{
+     position: absolute;
+        padding-left: 3px;
+        top:1200px;
+        left: 98px;
+        width:350px;
+        height:350px;
+
+}
+
+.Qadisha{
+     position: absolute;
+        padding-left: 3px;
+        top:1200px;
+        left:286px;
+        width:350px;
+        height:350px;
+
+}
+.baatara2{
+    position: absolute;
+        padding-left: 3px;
+        top:1200px;
+        left:286px;
+        width:350px;
+        height:350px;
+
+}
+.jabelmoussa{
+    position: absolute;
+        padding-left: 3px;
+        top:1200px;
+        left:477px;
+        width:350px;
+        height:350px;
+}
+
+.lake{
+    position: absolute;
+        padding-left: 3px;
+        top:1396px;
+        left:190px;
+        width:350px;
+        height:350px;
+
+}
+.jezzine{
+     position: absolute;
+        padding-left: 3px;
+        top:1396px;
+        left:380px;
+        width:350px;
+        height:350px;
+}
+.footer2{
+background-color: rgb(169, 189, 163);
+    color:black;
+    align-items: center;
+    padding:20px 0;
+    margin-top:2800px;
+    height:50px;
+    margin-bottom: 0;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2), 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+h6{
+    font-size:20px;
+     display: flex;
+     justify-content: center;
+    }
+
+    .newh3{
+        left:13px;
+    }
+
+  
+.newh4{
+    position:absolute;
+    top:2319px;
+    left:1050px;
+}
+
+.newh5{
+    position:absolute;
+    top:1520px;
+    left:199px;
+
+}
+.newh6{
+    position:absolute;
+    top:1520px;
+    left:389px;
+
+}
+.new7{
+    position:absolute;
+    top:1520px;
+    left:580px;
+}
+
+.new8{
+    position:absolute;
+    top:1714px;
+    left:300px;
+
+}
+
+.new9{
+    position:absolute;
+    top:1714px;
+    left:468px;
+
+}
+header{
+    z-index:1000;
+}
+
+</style>
+
+<body>
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <h1 id="colortext">NATURE</h1>
+            <p>Explore the landscopes of Lebanon</p>
+        </div>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="nature.html">Nature</a></li>
+                <li><a href="food.html">Food </a></li>
+            </ul>
+        </nav>
+
+    </header>
+    </div>
+
+    <main class="pic">
+        <div class="image-sec">
+            <img src="./assets/peaks.jpg" alt="mountains-peaks">
+
+        </div>
+        <h2>🌄 Mountains & Peaks</h2>
+        <div class="image-new">
+            <img src="assets/mountains.jpg" alt="mountain-peaks-new" class="image-new">
+        </div>
+        <div class="new-image-mt">
+            <img src="./assets/bird-eye-shot-huge-picturesque-mountains-cliffs-partly-covered-green-trees.jpg"
+                alt="mountain" class="new-peak">
+        </div>
+        <div class="fourth-img">
+            <img src="./assets/newww-img -mountain.webp" alt="mountain" class="fourth-img">
+        </div>
+        <hr>
+
+        <div class="paragraph">
+            <p class="text">Lebanon is defined by its two majestic mountain chains running parallel north to south:<br>
+                the Mount Lebanon Range (Jabal Lubnan) in the west and the Anti-Lebanon Range in the east,<br> separated
+                by the Beqaa Valley. The Mount Lebanon Range is home to the country's<br> highest peak, Qurnat as
+                Sawda', which soars to 3,088 meters.<br>These snow-capped mountains, historically crucial as refuges and
+                as the source of the famous<br> Cedars of Lebanon, are vital for the nation's water supply and are
+                popular destinations <br>for both winter skiing and summer hiking.
+            </p>
+        </div>
+
+        <div class="baatara">
+            <img src="./assets/tree-nature-img-page.jpg" alt="baatara" class="baatara">
+            <h2 class="new-tiltle">🌲 Forest & Reserves</h2>
+        </div>
+
+        <div class="river">
+            <img src="./assets/nature-page-mountain.jpg" alt="river" class="river">
+        </div>
+
+        <div class="forest">
+            <img src="./assets/forest.jpg" alt="forest" class="forest">
+        </div>
+        <div class="paragraph2">
+            <p class="text">Lebanon, though small, protects vital ecosystems through a network of nature reserves,<br>
+                with the magnificent Cedar of Lebanon forests being the most famous. <br>Key areas like the Al Shouf
+                Cedar Nature Reserve (the largest), the UNESCO-listed Cedars <br>of God, and the Horsh Ehden Nature
+                Reserve preserve not only ancient cedars but<br> also rich biodiversity, including endemic plants and
+                various wildlife.<br> Beyond the mountains, reserves like the Tyre Coast Nature Reserve protect
+                endangered <br>sea turtles, and the Aammiq Wetland provides a crucial stopover for migratory birds.<br>
+                These protected areas are fundamental to conserving the nation's water resources, <br>supporting unique
+                species, and sustaining ecotourism.</p>
+        </div>
+
+
+        <div class="new-river">
+            <img src="./assets/nahribrahim-1.jpg" alt="river" class="new-river">
+            <h3>Faraya</h3>
+        </div>
+
+
+        <div class="nahribrahim">
+            <img src="./assets/ski.jpg"alt='nahribrahim 'class="nahribrahim ">
+            <h3 class="newh3">Nahr Ibrahim</h3>
+        </div>
+
+        <div class="jeitacave">
+             <h2 class="places">🌿 Different Natural places in Lebanon </h2>
+            <img src="assets/jeita.jpg"alt="jeitacave"class="jeita">
+            <h3 class="newh4">Jeita Cave</h3>
+    
+        </div>
+
+    <div class="cedar">
+        <img src="./assets/cedar-tree.jpg"alt="cedar"class="cedar">
+        <h3 class="newh5">Kadisha Valley</h3>
+    </div>
+
+    <div class="Qadisha Valley">
+        <img src="./assets/bcharre-lebanon-Qadisha valley.jpg"alt="bcharre"class="Qadisha">
+    </div>
+    
+    <div class="baatara2">
+        <img src="./assets/baatara-george-waterfall-3_orig.jpeg"alt="baatarawaterfall"class="baatara2">
+        <h3 class="newh6">Baatara Gorge</h3>
+    </div>
+    
+   <div class="jabelmoussa">
+    <img src="./assets/Lebanon_The-Majestic-Chouwan.jpeg"alt="jabelmoussa"class="jabelmoussa">
+    <h3 class="new7">Jabel Moussa</h3>
+   </div>
+   <div class="lake">
+    <img src="./assets/istockphoto-1249706551-612x612-naturepage.jpg"alt="lake"class="lake">
+    <h3 class="new8">Aaqoura Lake</h3>
+   </div>
+   <div class="jezzine">
+    <img src="./assets/Jezzine-waterfall-768x576.jpg"alt="jezzine"class="jezzine">
+    <h3 class="new9">Jezzine</h3>
+   </div>
+
+    </main>
+
+
+<footer>
+    <h6 class="footer2">&copy;2025 Discover Lebanon |All rights reserved </h6>
+
+</footer>
+       
+</body>
+
+
+
+</html>

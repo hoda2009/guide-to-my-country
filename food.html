@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food page</title>
+</head>
+<style>
+    body{
+        padding: 0;
+        margin: 0;
+
+    }
+  
+
+    a:hover{
+        text-shadow:black;
+        color:rgb(211, 211, 16);
+        text-decoration: none;
+    }
+    body{
+        background-color: rgb(218, 234, 213);}
+     .heroo{
+        display: flex;
+        flex-direction: column;
+    }
+.hero-section{
+    background-image:url(./assets/food-page.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:100%;
+    height:400px;
+    margin: 0;
+    position:relative;
+    margin-top: 0;
+  
+  
+   }
+   .hero-content{
+    position: absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    font-size:25px;
+      color:rgba(243, 237, 237, 0.952);
+        font-size:25px;
+        text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+        text-align: center;
+        letter-spacing:5px;
+    
+    }
+    .hero-content h1{
+        letter-spacing: 3px;
+        font-family:'Times New Roman', Times, serif;
+        font-size:60px;
+        background-color: rgba(12, 239, 12, 0.3);
+        display: inline-block;
+    
+    }
+    
+    .hero-content p{
+        letter-spacing:5px;
+          text-shadow:2px 2px 5px white;
+    color: rgb(249, 245, 245);
+    font-size: 35px;
+    background-color: rgba(12, 239, 12, 0.2);
+
+    }
+
+
+    
+nav ul {
+    display:flex;
+    list-style-type:none;
+    justify-content:center;
+    gap:40px;
+    margin-top:250px;
+    padding:20px 0;
+    background-color:rgb(255, 255, 255,0.5);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 10px;
+    padding:10px 20px;}
+
+.nav-bar{
+    position: absolute;
+    bottom:0;
+    width: 100%;
+}
+nav ul li a {
+    color:rgb(244, 242, 242);
+    text-decoration:none;
+    margin-left: 40px;
+    font-weight: bolder;
+    font-size:27px;
+    transition:all 0.3s ease;
+    padding:40px;
+}
+.nav-bar ul li a{
+    color:rgb(24, 24, 22);
+}
+nav ul li a:hover {
+    background-color: #f0f0f0;
+    color: rgb(210, 81, 115);
+    border-radius:15px;
+     box-shadow: 10px 10px 5px lightgray;
+     font-size:29px;
+    padding:0 10px
+}
+nav ul{
+    margin-bottom: 0;
+}
+
+h3{
+        color: rgb(105, 38, 16);
+        font-size:30px;
+        position: absolute;
+        left:607px;
+         top: 500px;
+        font-style: oblique;}
+img{
+    position:absolute;
+    width:450px;
+    height:400px;
+    top:500px;
+    border-radius:15px;
+    margin-left:80px;
+    border:4px solid rgb(107, 7, 5);
+
+    }
+
+
+.paragraph{
+    position:absolute;
+     top: 580px;
+    left:600px;
+    font-size:20px;
+    text-shadow: 0 0 8px rgb(230, 211, 211);
+    border-left:4px solid rgb(107, 7, 5);
+    padding-left: 15px;
+    line-height:1.7;
+    background:rgba(215, 210, 210, 0.08);
+padding-right:230px;}
+
+.new-image{
+    position:relative;
+    top:150px;
+}
+
+    .place h4{
+     color:rgb(105, 38, 16);
+        font-size:30px;
+        position: absolute;
+        left:607px;
+        top:1049px;
+        font-style: oblique;}
+
+    .pagr{
+    position: absolute;
+    top:569px;
+    left:600px;
+    font-size:20px;
+    text-shadow: 0 0 8px rgb(230, 211, 211);
+    border-left:4px solid  rgb(107, 7, 5);
+    padding-left: 15px;
+    line-height:1.7;
+    background:rgba(215, 210, 210, 0.08);
+padding-right: 230px;}
+.image3{
+    position:relative;
+    top:680px;
+
+}
+.pag3{
+     position: absolute;
+     top: 579px;
+    left:600px;
+    font-size:20px;
+    text-shadow: 0 0 8px rgb(230, 211, 211);
+    border-left:4px solid rgb(107, 7, 5);
+    padding-left: 15px;
+    line-height:1.7;
+    background:rgba(215, 210, 210, 0.08);
+padding-right: 230px;}
+
+.new-place h4{
+    color:rgb(105, 38, 16);
+        font-size:30px;
+        position: absolute;
+        left:607px;
+         top: 1580px;
+        font-style: oblique;}
+
+.image4{
+    position:relative;
+     top:1226px;
+}
+
+.pag4{
+    position: absolute;
+    top:600px;
+    left:600px;
+    font-size:20px;
+    text-shadow: 0 0 8px rgb(230, 211, 211);
+    border-left:4px solid  rgb(107, 7, 5);
+    padding-left: 15px;
+    line-height:1.7;
+    background:rgba(215, 210, 210, 0.08);
+    padding-right: 230px;
+   
+}
+
+.cedar h4{
+     color: rgb(105, 38, 16);
+        font-size:30px;
+        position: absolute;
+        left:607px;
+        top:2160px;
+        font-style: oblique;
+
+}
+.hummus h4{
+     color:rgb(105, 38, 16);
+        font-size:30px;
+        position: absolute;
+        left:607px;
+        top:2676px;
+        font-style: oblique;}
+.image5{
+     position:relative;
+     top:1740px;
+}
+
+.parg5{
+  position: absolute;
+    top:600px;
+    left:600px;
+    font-size:20px;
+    text-shadow: 0 0 8px rgb(230, 211, 211);
+    border-left:4px solid  rgb(107, 7, 5);
+    padding-left: 15px;
+    line-height:1.7;
+    background:rgba(215, 210, 210, 0.08);
+    padding-right: 230px;
+}
+.footer{
+     background-color: rgb(169, 189, 163);
+    color:black;
+    text-align: center;
+    padding:20px 0;
+    margin-top:2700px;
+     text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.8), 0 0 5px rgba(0, 0, 0, 0.6);
+
+    font-size: 20px;
+}
+</style>
+<body>
+     <main class="heroo">
+    <header class="hero-section">
+        <div class="hero-content">
+            <h1>CUISINE</h1>
+            <p class="title">Taste the Soul of Lebanon</p>
+            </div>
+
+         <nav class="nav-bar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="culture.html">Culture</a></li>
+             <li><a href="nature.html">Nature</a></li>
+            <li><a href="food.html">Food </a></li>
+            </ul>
+        </nav>
+    </header>
+    </main>
+<div class="main2">
+<h3>Tabbouleh</h3>
+    <img src="./assets/tabbouleh.jpg"alt="tabbouleh">
+    <div class="paragraph">
+<p>Tabbouleh is the quintessential Lebanese salad, celebrated for its vibrant freshness and herbaceous flavor, where finely chopped parsley and mint take center stage. This bright green dish is lightly tossed with diced tomatoes, scallions, and a minimal amount of fine bulgur, reflecting its authentic status as an herb, not a grain, salad. Dressed simply with generous amounts of fresh lemon juice and high-quality olive oil, Tabbouleh is a foundational component of any Lebanese *mezze*, embodying the country's love for simple, zesty, and nutritious cuisine.<br>
+ <a href="https://youtu.be/tj7HF_iMO5U?si=KOEBMCEmtA-YUujb"target="_blank">📌Discover the full Tabbouleh recipe and preparation steps in this video!</a></p>
+    </div>
+
+
+<div class="place">
+    <h4>Kibbeh</h4>
+    </div>
+    <div class="new-image">
+    <img src="./assets/Kibbeh.jpeg"alt="kibbeh">
+    <p class="pagr">Kibbeh is widely considered the national dish of Lebanon, a culinary masterpiece crafted from a finely ground paste of lean meat—typically lamb or beef—and bulgur wheat, all intensely seasoned with classic Levantine spices like allspice, cinnamon, and mint. It boasts a remarkable versatility, appearing in many forms: the iconic deep-fried, torpedo-shaped croquettes, the baked, layered pie known as *Kibbeh bi Siniyeh*, or as a creamy soup (Kibbeh bi Laban). The raw version, Kibbeh Nayyeh, is a celebrated regional delicacy, traditionally made with the freshest meat and is a true centerpiece of Lebanese hospitality.<br>
+    <a href="https://youtu.be/zr4iGb0WJIE?si=D_YR254SzLhMp1ml"target="_blank">📌Discover the full Kibbeh recipe and preparation steps in this video!</a></p>
+    </div>
+
+<div class="new-place">
+    <h4>Grape Leaves</h4>
+    </div>
+    <div class="image3">
+        <img src="./assets/Stuffed-grape-leaves-.jpg"alt="grape leaves">
+        <p class="pag3">Warak Enab is the Lebanese term for stuffed grape leaves, a beloved national dish with two main preparations. The meat version (bi Lahme) is filled with spiced rice and ground meat, often slow-cooked with lamb in a lemon-garlic broth. The vegetarian version (bi Zeit) features a filling of rice, parsley, mint, and tomatoes, cooked in olive oil and lemon, and is served cold. Both require delicate rolling and a long simmer, making them a true labor of love in Lebanese homes.<br>
+        <a href="https://youtu.be/oXSdAGhOwKM?si=AsN87Qha9Wsm6zAV"target="_blank">📌Discover the full grape-leaves(Warak enab) recipe and preparation steps in this video!</a></p>
+     </div>
+
+     <div class="cedar">
+    <h4>Lamb Sfiha</h4>
+    </div>
+    <div class="image4">
+        <img src="./assets/lebanese-lamb-sfiha.jpg"alt="sfiha">
+        <p class="pag4">Lamb Sfiha( Sfeeha or Lahm bi Ajeen) is a classic savory Levantine flatbread topped with a highly seasoned mixture of ground lamb and finely chopped vegetables. The meat is boldly flavored with the aromatic 7-Spice blend and a necessary tangy note of pomegranate molasses or lemon. Baked into small, open-faced rounds or squares, these rich meat pies are a staple of Middle Eastern cuisine.<br>
+        <a href="https://youtube.com/shorts/L17ZJXA4Ncg?si=3o-6OR72sSiF-0pd"target="_blank">📌Discover the full Lamb Sfiha recipe and preparation steps in this video!</a></p>
+ </div>
+<div class="hummus">
+    <h4>Hummus</h4>
+</div>
+<div class="image5">
+    <img src="./assets/Hummus-12.jpg"alt="hummus">
+    <p class="parg5">Hummus is a creamy, flavorful dip or spread originating in the Middle East, traditionally made from mashed chickpeas blended with tahini (ground sesame seeds), lemon juice, and garlic. It's a staple of Mediterranean and Middle Eastern cuisine, highly prized for its nutritional value and versatility. This popular dish is typically served with pita bread, vegetables, or as a condiment.<br>
+    <a href="https://youtu.be/_JNhOq14irM?si=M3m8Ld6OW8ODsdeR"target="_blank">📌Discover the full Hummus recipe and preparation steps in this video!</a> </p>
+    </div> 
+</div>
+<hr>
+
+<footer class="footer">
+    <p>&copy;2025 Discover Lebanon |All rights reserved </p>
+
+</footer>
+</body>
+</html>
